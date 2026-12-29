@@ -951,6 +951,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 * [OpenScreen](https://github.com/getopenscreen/openscreen) - Open-source tool for creating polished screen demos and walkthrough videos. [![][OSS]](https://github.com/getopenscreen/openscreen) ![][FREE]
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - A lightweight and high-performance screen recorder for macOS [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - Open-source screen recorder and editor for polished demos, tutorials, and product videos. [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
+* [Reel](https://desktopgoods.app/apps/reel) - Screen recorder that zooms in on every click by itself, smooths the cursor and exports up to 4K MP4 with no watermark. ![][NAT]
 * [Reframed](https://reframed.dev) - Screen recorder with a built-in editor. [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - Screen recorder for polished videos with automatic motion effects.
 * [ScreenKite](https://www.screenkite.com/) - Native screen recorder and editor with auto-zoom, AI enhancements, device mockups, and teleprompter. ![][FREE]

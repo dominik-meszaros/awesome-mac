@@ -687,6 +687,7 @@ Awesome Mac
 * [OpenScreen](https://github.com/getopenscreen/openscreen) - 用于制作产品演示和操作讲解视频的开源工具。 [![][OSS]](https://github.com/getopenscreen/openscreen) ![][FREE]
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - 多功能、轻量化、高性能的 macOS 屏幕录制工具 [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - 用于制作演示、教程和产品视频的开源录屏与编辑工具。 [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
+* [Reel](https://desktopgoods.app/apps/reel) - 自动在每次点击处放大并平滑光标的录屏工具，可导出最高 4K 的无水印 MP4。 ![][NAT]
 * [Reframed](https://reframed.dev) - 内置编辑器的录屏工具。 ![][OSS](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - 可自动生成动态效果的录屏工具。
 * [ScreenKite](https://www.screenkite.com/) - 原生屏幕录制和编辑工具，支持自动缩放、AI 增强、设备模型和提词器。 ![][FREE]

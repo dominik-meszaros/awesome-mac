@@ -949,6 +949,7 @@ Awesome Mac
 * [OpenScreen](https://github.com/getopenscreen/openscreen) - プロダクトデモや操作説明動画を作れるオープンソースツール。 [![][OSS]](https://github.com/getopenscreen/openscreen) ![][FREE]
 * [Quick Recorder](https://lihaoyun6.github.io/quickrecorder/) - macOS用の軽量で高パフォーマンスのスクリーンレコーダー。 [![][OSS]](https://github.com/lihaoyun6/QuickRecorder) ![][FREE]
 * [Recordly](https://recordly.dev/) - デモ、チュートリアル、プロダクト動画向けのオープンソース画面録画・編集ツール。 [![][OSS]](https://github.com/webadderallorg/Recordly) ![][FREE]
+* [Reel](https://desktopgoods.app/apps/reel) - クリックごとに自動でズームし、カーソルを滑らかにする画面録画ツール。透かしなしで最大4KのMP4を書き出せます。 ![][NAT]
 * [Reframed](https://reframed.dev) - 内蔵エディター付きの画面録画ツール。 [![][OSS]](https://github.com/jkuri/Reframed) ![][FREE]
 * [Screen Studio](https://www.screen.studio/) - 自動モーション効果で見栄えのする動画を作れる画面録画ツール。
 * [ScreenKite](https://www.screenkite.com/) - 自動ズーム、AI機能強化、デバイスモックアップ、テレプロンプターを備えたネイティブ画面録画・編集ツール。 ![][FREE]
